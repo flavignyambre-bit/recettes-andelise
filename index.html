@@ -1225,7 +1225,7 @@ const NOUVELLES = [
   { id: "terrine-fromage-frais", titre: "Terrine de fromage frais aux fines herbes", personnes: "6 personnes", four: "Th. 6 (200 °C)", temps: "35 min environ",
     groupes: [{ items: ["1 boîte de 410 g de lait concentré non sucré Gloria", "4 œufs", "2 fromages de chèvre frais", "3 cuil. à soupe de persil haché", "3 cuil. à soupe de noisettes concassées", "Beurre, sel, poivre"] }],
     etapes: ["Préchauffer le four à 200 °C. Faire dorer les noisettes à sec dans une poêle, puis les laisser refroidir.", "Écraser les chèvres, ajouter les œufs battus, le lait, les herbes et les noisettes ; saler, poivrer et bien mélanger.", "Verser dans un moule à cake beurré et cuire environ 35 min."],
-    notes: ["Tiède avec une salade, ou froid à la place du fromage.", IMPRIMEE], photos: ["IMG_4348"] },
+    notes: ["Tiède avec une salade, ou froid à la place du fromage.", IMPRIMEE], photos: ["IMG_4525"] },
   { id: "taboule-awatif", titre: "Taboulé Awatif", personnes: "4 personnes",
     groupes: [{ items: ["2 cuillères à soupe de boulgour", "1 oignon, ou mieux, un blanc de poireau", "3 ou 4 tomates", "½ bouquet de persil plat", "2 ou 3 citrons", "Huile d'olive", "1 petit poivron vert", "Quelques feuilles de salade pour la présentation", "Olives noires pour la décoration", "Sel, poivre noir"] }],
     etapes: ["Laver le boulgour, le faire tremper dans l'eau une demi-heure.", "Hacher tous les ingrédients à la main.", "Mélanger, sans le citron.", "Ajouter ½ citron pressé et la pulpe d'½ citron.", "Saler, poivrer (poivre noir)."],
@@ -1252,11 +1252,11 @@ const NOUVELLES = [
   { id: "gateau-courgettes-saumon", titre: "Gâteau de courgettes au saumon", personnes: "6 à 8 personnes", four: "Th. 7 (220 °C)", temps: "50 min environ",
     groupes: [{ items: ["2 boîtes de 160 g de lait concentré non sucré Gloria", "4 œufs", "1,5 kg de courgettes", "6 tranches de saumon fumé", "2 cuil. à soupe rases de farine (30 g)", "1 petite cuil. à café de curry", "Sel, poivre"] }],
     etapes: ["Préchauffer le four à 220 °C. Laver les courgettes et les râper dans la longueur avec une grosse grille ; les cuire 5 min à la vapeur et les égoutter.", "Fouetter les œufs avec la farine, le curry, le sel, le poivre et le lait.", "Dans un moule à charlotte beurré, alterner la préparation, les courgettes et les tranches de saumon jusqu'à épuisement.", "Cuire environ 50 min. Démouler, servir tiède ou froid."],
-    notes: ["Avec un riz parfumé ou une salade de saison.", IMPRIMEE], photos: ["IMG_4349"] },
+    notes: ["Avec un riz parfumé ou une salade de saison.", IMPRIMEE], photos: ["IMG_4526"] },
   { id: "gateau-moules-epinards", titre: "Gâteau de moules aux épinards", personnes: "6 personnes", four: "Th. 7 (220 °C)", temps: "40 min",
     groupes: [{ items: ["1 boîte de 410 g de lait concentré non sucré Gloria", "4 œufs", "300 g de moules surgelées", "300 g d'épinards hachés surgelés", "4 cuil. à soupe de fécule de maïs", "1 petit verre de vin blanc (10 cl)", "1 cuil. à soupe de crème fraîche", "50 g de gruyère râpé", "Sel, poivre"] }],
     etapes: ["Décongeler les épinards et les moules ; préchauffer le four à 220 °C.", "Mélanger le lait et les œufs, ajouter 3 cuillerées de fécule et le gruyère ; assaisonner.", "Égoutter les moules en gardant leur jus. Les répartir dans un moule à manqué beurré, puis les épinards bien pressés par-dessus.", "Verser la préparation et cuire 40 min.", "Pour la sauce : chauffer le jus des moules avec la crème et le vin, lier avec la dernière cuillerée de fécule et laisser cuire une minute, jusqu'à ce qu'elle épaississe."],
-    notes: [IMPRIMEE], photos: ["IMG_4350"] },
+    notes: [IMPRIMEE], photos: ["IMG_4527"] },
   { id: "saint-jacques-bacon", titre: "Noix de Saint-Jacques au bacon",
     groupes: [{ items: ["Noix de Saint-Jacques", "Bacon", "Noix de coco râpée", "Paprika, sel, poivre", "Huile d'olive", "(Crème ou lait en poudre)"] }],
     etapes: ["Dans un peu d'huile d'olive, faire revenir les noix avec le bacon et la noix de coco râpée, pour caraméliser.", "Ajouter le paprika, le sel, le poivre et un peu d'eau.", "Éventuellement, ajouter de la crème ou du lait en poudre pour épaissir."],
@@ -1901,6 +1901,18 @@ TOUTES["gateau-chocolat-dom"] = { id: "gateau-chocolat-dom", titre: "Gâteau au 
   photos: ["IMG_4513"] };
 PLAN.find(c => c.id === "gateaux").ids.unshift("gateau-chocolat-dom");
 CREDITS_AJOUTS["gateau-chocolat-dom"] = { nom: "Dominique", texte: "Recette de Dominique" };
+/* Les pages retrouvées du 14 et du 15 janvier */
+TOUTES["gateau-ananas"] = { id: "gateau-ananas", titre: "Gâteau à l'ananas", sousTitre: "Samedi 14 janvier", temps: "40 min",
+  groupes: [{ items: ["150 g de farine", "150 g de beurre", "100 g de sucre", "3 œufs", "½ sachet de levure", "25 morceaux de sucre (pour le caramel)", "10 tranches d'ananas"] }],
+  etapes: ["Travailler les jaunes et le sucre.", "Ajouter le beurre ramolli.", "Ajouter la farine, la levure et les blancs montés en neige ferme.", "Caraméliser le fond d'un moule à tarte avec les morceaux de sucre, puis laisser refroidir le caramel.", "Placer 10 tranches d'ananas égouttées sur le caramel.", "Recouvrir avec la pâte.", "Mettre au four 40 min.", "Démouler chaud et arroser avec le jus d'ananas."],
+  photos: ["IMG_4522"] };
+TOUTES["creme-anglaise"] = { id: "creme-anglaise", titre: "Crème anglaise", sousTitre: "Dimanche 15 janvier", personnes: "4 personnes",
+  groupes: [{ items: ["½ litre de lait", "1 gousse ½ de vanille", "3 jaunes d'œufs", "75 g de sucre"] }],
+  etapes: ["Faire bouillir le demi-litre de lait avec la gousse et demie de vanille.", "Le verser sur les 3 jaunes d'œufs battus avec le sucre.", "Faire épaissir le tout sur feu doux."],
+  photos: ["IMG_4523"] };
+PLAN.find(c => c.id === "gateaux").ids.push("gateau-ananas");
+PLAN.find(c => c.id === "bases").ids.push("creme-anglaise");
+
 
 
 /* Les fêtes, chacune avec son emoji ; une étoile les sépare */
@@ -2218,7 +2230,7 @@ Object.assign(VIGNETTE, { "crepes-simplissimes": "poele", "gateau-choco-moelleux
   "terrine-deux-saumons": "moule", "gateau-magique-citron": "citron", "gateau-carottes-abricots": "moule", "oatmeal-cookies": "fouet", "tarte-pralines": "tarte",
   "banana-bread-eli": "moule", "pulled-pork": "cocotte", "soupe-potimarron-gingembre": "soupiere", "baklava": "amphore", "flans-coco": "moule",
   "glace-coco-curcuma": "coupe", "glace-sesame-noir": "coupe", "glace-noisette-piemont": "coupe", "sorbet-framboise-sumac": "baies",
-  "muffins-anglais": "poele", "salade-jambon-stilton": "poire", "saucisses-puree": "cocotte", "gateau-pain-perdu": "moule", "gateau-chocolat-dom": "chocolat", "choco-coeur-liquide": "chocolat" });
+  "muffins-anglais": "poele", "salade-jambon-stilton": "poire", "saucisses-puree": "cocotte", "gateau-pain-perdu": "moule", "gateau-chocolat-dom": "chocolat", "choco-coeur-liquide": "chocolat", "gateau-ananas": "moule", "creme-anglaise": "casserole" });
 const vignette = r => DESSINS[VIGNETTE[r.id]] || DESSINS.fouet;
 
 /* ---------- Minuteurs ---------- */
@@ -2236,7 +2248,7 @@ const LIENS = [
   [/p[âa]tes? bris[ée]es?/gi, "pate-brisee"], [/p[âa]tes? sabl[ée]es?/gi, "pate-sablee"], [/p[âa]tes? feuillet[ée]es?/gi, "pate-feuilletee"],
   [/p[âa]tes? [àa] choux/gi, "pate-a-choux"], [/(?:sauce )?b[ée]chamel/gi, "bechamel"], [/pesto/gi, "mon-pesto"],
   [/pain d['’][ée]pices/gi, "pain-epices"], [/nutella/gi, "nutella-maison"], [/copeaux de chocolat/gi, "copeaux-et-glacage"],
-  [/brioche(?![a-zà-ÿ])/gi, "brioche"]
+  [/brioche(?![a-zà-ÿ])/gi, "brioche"], [/cr[èe]me anglaise/gi, "creme-anglaise"]
 ];
 const lier = (html, soi) => {
   let dansLien = false;
